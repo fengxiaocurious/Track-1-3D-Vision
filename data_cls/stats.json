@@ -1,0 +1,233 @@
+{
+  "task": "robust point cloud classification (ModelNet40-C style)",
+  "preprocessing": "Symmetric design: every source shape is replicated 3 times in train, val, and test, with 3 distinct (corruption, severity) cells drawn uniformly at random from the 7 x 3 = 21 cells (without replacement) using private staff seeds. Train/val files preserve the class label via the parent directory name; test files are anonymised flat 5-digit IDs and the corruption / severity / source mapping is held in _staff/test_answer_key.csv.",
+  "replicas_per_source_shape": 3,
+  "num_classes": 40,
+  "train_size": 25086,
+  "val_size": 4434,
+  "test_size": 7404,
+  "train_source_shapes": 8362,
+  "val_source_shapes": 1478,
+  "test_source_shapes": 2468,
+  "test_point_count": {
+    "min": 78,
+    "max": 2458,
+    "mean": 1885.2853862776878
+  },
+  "corruptions": [
+    "jitter",
+    "scale",
+    "rotate",
+    "dropout_global",
+    "dropout_local",
+    "add_global",
+    "density_inc"
+  ],
+  "severities": [
+    1,
+    2,
+    3
+  ],
+  "per_class_counts": {
+    "airplane": {
+      "train": 1593,
+      "val": 282,
+      "test_source": 100
+    },
+    "bathtub": {
+      "train": 270,
+      "val": 48,
+      "test_source": 50
+    },
+    "bed": {
+      "train": 1314,
+      "val": 231,
+      "test_source": 100
+    },
+    "bench": {
+      "train": 441,
+      "val": 78,
+      "test_source": 20
+    },
+    "bookshelf": {
+      "train": 1458,
+      "val": 258,
+      "test_source": 100
+    },
+    "bottle": {
+      "train": 855,
+      "val": 150,
+      "test_source": 100
+    },
+    "bowl": {
+      "train": 162,
+      "val": 30,
+      "test_source": 20
+    },
+    "car": {
+      "train": 501,
+      "val": 90,
+      "test_source": 100
+    },
+    "chair": {
+      "train": 2268,
+      "val": 399,
+      "test_source": 100
+    },
+    "cone": {
+      "train": 426,
+      "val": 75,
+      "test_source": 20
+    },
+    "cup": {
+      "train": 201,
+      "val": 36,
+      "test_source": 20
+    },
+    "curtain": {
+      "train": 348,
+      "val": 63,
+      "test_source": 20
+    },
+    "desk": {
+      "train": 510,
+      "val": 90,
+      "test_source": 86
+    },
+    "door": {
+      "train": 279,
+      "val": 48,
+      "test_source": 20
+    },
+    "dresser": {
+      "train": 510,
+      "val": 90,
+      "test_source": 86
+    },
+    "flower_pot": {
+      "train": 381,
+      "val": 66,
+      "test_source": 20
+    },
+    "glass_box": {
+      "train": 435,
+      "val": 78,
+      "test_source": 100
+    },
+    "guitar": {
+      "train": 396,
+      "val": 69,
+      "test_source": 100
+    },
+    "keyboard": {
+      "train": 369,
+      "val": 66,
+      "test_source": 20
+    },
+    "lamp": {
+      "train": 315,
+      "val": 57,
+      "test_source": 20
+    },
+    "laptop": {
+      "train": 381,
+      "val": 66,
+      "test_source": 20
+    },
+    "mantel": {
+      "train": 723,
+      "val": 129,
+      "test_source": 100
+    },
+    "monitor": {
+      "train": 1185,
+      "val": 210,
+      "test_source": 100
+    },
+    "night_stand": {
+      "train": 510,
+      "val": 90,
+      "test_source": 86
+    },
+    "person": {
+      "train": 225,
+      "val": 39,
+      "test_source": 20
+    },
+    "piano": {
+      "train": 588,
+      "val": 105,
+      "test_source": 100
+    },
+    "plant": {
+      "train": 609,
+      "val": 108,
+      "test_source": 100
+    },
+    "radio": {
+      "train": 264,
+      "val": 48,
+      "test_source": 20
+    },
+    "range_hood": {
+      "train": 294,
+      "val": 51,
+      "test_source": 100
+    },
+    "sink": {
+      "train": 327,
+      "val": 57,
+      "test_source": 20
+    },
+    "sofa": {
+      "train": 1734,
+      "val": 306,
+      "test_source": 100
+    },
+    "stairs": {
+      "train": 315,
+      "val": 57,
+      "test_source": 20
+    },
+    "stool": {
+      "train": 228,
+      "val": 42,
+      "test_source": 20
+    },
+    "table": {
+      "train": 999,
+      "val": 177,
+      "test_source": 100
+    },
+    "tent": {
+      "train": 417,
+      "val": 72,
+      "test_source": 20
+    },
+    "toilet": {
+      "train": 876,
+      "val": 156,
+      "test_source": 100
+    },
+    "tv_stand": {
+      "train": 681,
+      "val": 120,
+      "test_source": 100
+    },
+    "vase": {
+      "train": 1212,
+      "val": 213,
+      "test_source": 100
+    },
+    "wardrobe": {
+      "train": 222,
+      "val": 39,
+      "test_source": 20
+    },
+    "xbox": {
+      "train": 264,
+      "val": 45,
+      "test_source": 20
+    }
+  }
+}
